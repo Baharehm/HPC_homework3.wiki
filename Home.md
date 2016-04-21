@@ -1,4 +1,4 @@
-# Done
+# Progress
 * Benchmark for GPU stencil (High system memory utilization)
 * Wrote a simple code to check the nvprof numbers:
 
